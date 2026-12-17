@@ -136,6 +136,4 @@ The consolidated **Dashboard Analysis On Store Data** view combines six linked P
 ## Author
 
 - **Aniket Kumar** — B.Tech CSE, Lovely School of Computer Science and Engineering, Lovely Professional University, Phagwara, Punjab
-- **Course:** INT217 — Introduction to Data Management (Jan–Apr 2025)
-- **Project Guide:** Ms. Nidhi Arora
-- **GitHub:** [@Aniket-Kumar42](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAniket-Kumar42)
+
